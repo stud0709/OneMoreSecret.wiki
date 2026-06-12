@@ -1,5 +1,5 @@
 # QR Code Scanner
-![QR Code Scanner](/images/scan2.png)
+![QR Code Scanner](./images/scan2.png)
 
 This is where you capture the QR code sequence using the camera preview. 
 

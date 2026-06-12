@@ -1,5 +1,5 @@
 # New Private Key
-![new private key](/images/new_private_key.png)
+![new private key](./images/new_private_key.png)
 
 This is a private key generator. Normally, you will use this function only once during the setup (or you will not use it at all if you have restored your private key from the backup document or generated it using [omsCompanion](https://github.com/stud0709/oms_companion)).
 

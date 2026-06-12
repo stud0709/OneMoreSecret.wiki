@@ -1,5 +1,5 @@
 # PIN Setup
-![PIN Setup Form](/images/pin_setup.png)
+![PIN Setup Form](./images/pin_setup.png)
 
 You can protect the app with a PIN. This does not really make sense at a first glance, since the key material is stored in the phone hardware and protected by the finger print. 
 
@@ -20,6 +20,6 @@ You can also "lock" the app at any time by pressing 🔒 on the [QR Scanner scre
 
 Once the PIN has been set up, you will see the following PIN pad as required:
 
-![PIN pad](/images/pin_pad.png)
+![PIN pad](./images/pin_pad.png)
 
 ⚠️ The digits will be shuffled every time the pad is displayed.
