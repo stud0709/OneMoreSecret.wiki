@@ -1,5 +1,5 @@
 # Auto-Type
-![auto-type controls](/readme_images/auto-type.png)
+![auto-type controls](/images/auto-type.png)
 
 With the auto-type feature, OneMoreSecret turns your smartphone into a keyboard. Depending on the context, you can type your password into a desktop application, share a public key as text etc. 
 
@@ -8,7 +8,7 @@ This tool also provides a typical *COPY* and *SEND TO* tool bar buttons for the 
 ## Setting Up Bluetooth
 You can make your phone visible to your PC for 60 seconds if you open the Bluetooth settings (to the left from *TYPE*) and press the Pairing button. After that, connect to the smartphone from your PC (it will be registered as an input device). 
 
-![Bluetooth](/readme_images/bluetooth_target.png)
+![Bluetooth](/images/bluetooth_target.png)
 
 For auto-type to work, select *Bluetooth-Target* (e.g. your desktop computer) and the correct *Keyboard Layout* (to the right from *TYPE*). Then press *TYPE*. 
 

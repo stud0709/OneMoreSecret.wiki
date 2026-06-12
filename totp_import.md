@@ -7,7 +7,7 @@ Once you set up OTP with an online service (say, [Microsoft](https://support.mic
 
 *OneMoreSecret* bar code scanner understands time-based OTP bar codes as well:
 
-![totp_import](./readme_images/totp_import.png)
+![totp_import](./images/totp_import.png)
 
 Following our philosophy (separation of concerns), *OneMoreSecret* will NOT store your OTP settings though. It will encrypt them with your private key (to do this, select the private key of your choice from the list) turning them into `oms00_...` notation, that you can copy, send to another app or [auto-type](autotype). 
 

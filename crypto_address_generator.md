@@ -12,4 +12,4 @@ Before you ask: **NO, *OneMoreSecret* is not a crypto wallet**, it does not stor
 
 If you want more Crypto Currency related features, please [vote](https://github.com/stud0709/OneMoreSecret/issues/21).
 
-![Crypto Address Generator](./readme_images/crypto_address_generator.png)
+![Crypto Address Generator](./images/crypto_address_generator.png)

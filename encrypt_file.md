@@ -11,7 +11,7 @@ You can encrypt single files on your smartphone using *Send To* aka *Share* func
 - Your file will be encrypted, the result has the same file name with *.oms00* at the end.
 - The *Send To* dialog will open again, this time for the resulting file.
 
-![File Encryption](./readme_images/encrypt_file.png)
+![File Encryption](./images/encrypt_file.png)
 
 ## Decryption
 If you want to decrypt an *.oms00* file, just send it to *OneMoreSecret* again. It will ask for your fingerprint to access the required key, decrypt the data and bring up the *Send To* dialog for the resulting file. 

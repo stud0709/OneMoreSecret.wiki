@@ -1,6 +1,6 @@
 # Decrypted Message
 
-![Decrypted Message](./readme_images/decrypted_message.png)
+![Decrypted Message](./images/decrypted_message.png)
 
 The decrypted message is displayed on this screen. The text is hidden per default, you can make it visible with the *eye* symbol (top right of the screen) if needed. 
 

@@ -15,7 +15,7 @@ For desktop version, continue with [Step 3](#setp-3-import-private-key). For mob
 ## Setp 3. Import Private Key
 You will generate your own Private Key in omsCompanion. We have prepared a sample key for this tutorial. To import it, please open the app and scan the following QR code sequence: 
 
-![Sample Key](readme_images/hello_world_key.gif)
+![Sample Key](images/hello_world_key.gif)
 
 The transport password for the key is `we are all mad here`
 
@@ -26,7 +26,7 @@ Now it is time to decrypt a secret message.
 
 Here it is:
 
-![Sample message](readme_images/hello_world_test.gif)
+![Sample message](images/hello_world_test.gif)
 
 - The app will ask for your fingerprint and decrypt the message. 
 - You can reveal the message with the switch on top of the screen.
@@ -53,7 +53,7 @@ Now it's time to generate a new password.
 
 Go back to the [QR scanner](qr_scanner) screen and choose [Password Generator](password_generator) from the menu. 
 
-![password generator](./readme_images/password_generator.png)
+![password generator](./images/password_generator.png)
 
 You can activate or disable different character classes, adjust length, generate other suggestions with 🪄 or edit the password manually. Once done, press and hold the key entry under *Encrypt With* - this will put your password into an encryption envelope. 
 
