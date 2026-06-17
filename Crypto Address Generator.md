@@ -2,7 +2,7 @@
 
 Personally, I am not into crypto currency, but nevertheless, it is a fascinating piece of technology (and human frenzy). Resembles the [Tulip Mania](https://en.wikipedia.org/wiki/Tulip_mania) in a way, but as long as everybody agrees on the value...
 
-Anyway: if you need a Bitcoin Cold Wallet, you can now use *OneMoreSecret* for that. It will generate a Bitcoin key pair and protect the private key in the same manner as all other secrets, so you will need your mobile phone to [access](crypto_address) it again. 
+Anyway: if you need a Bitcoin Cold Wallet, you can now use *OneMoreSecret* for that. It will generate a Bitcoin key pair and protect the private key in the same manner as all other secrets, so you will need your mobile phone to [access](Crypto-Address) it again. 
 
 Apart from that, you can also generate a backup file (the private key data in it is also encrypted), ~~print it out and dig it in your garden~~.
 

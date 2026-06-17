@@ -16,7 +16,7 @@ So far so good, but what is the Panic PIN? It's a second PIN that will immediate
 - the keys will be deleted without further notice
 - after the keys have been deleted, Panic PIN will act exactly as the normal PIN saying "PIN accepted"
 
-You can also "lock" the app at any time by pressing 🔒 on the [QR Scanner screen](qr_scanner). If you now try to decode some data, you will have to enter your PIN first.
+You can also "lock" the app at any time by pressing 🔒 on the [QR Scanner screen](QR-Code-Scanner). If you now try to decode some data, you will have to enter your PIN first.
 
 Once the PIN has been set up, you will see the following PIN pad as required:
 

@@ -9,7 +9,7 @@ Once you set up OTP with an online service (say, [Microsoft](https://support.mic
 
 ![totp_import](./images/totp_import.png)
 
-Following our philosophy (separation of concerns), *OneMoreSecret* will NOT store your OTP settings though. It will encrypt them with your private key (to do this, select the private key of your choice from the list) turning them into `oms00_...` notation, that you can copy, send to another app or [auto-type](autotype). 
+Following our philosophy (separation of concerns), *OneMoreSecret* will NOT store your OTP settings though. It will encrypt them with your private key (to do this, select the private key of your choice from the list) turning them into `oms00_...` notation, that you can copy, send to another app or [auto-type](Auto-Type). 
 
 You access your OTP configuration in the [same way](README#how-it-works) as your passwords.
 

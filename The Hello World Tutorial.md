@@ -19,7 +19,7 @@ You will generate your own Private Key in omsCompanion. We have prepared a sampl
 
 The transport password for the key is `we are all mad here`
 
-[*DECRYPT* and *SAVE* the key](./key_import.md) - it will be stored in your phone's key store.
+[*DECRYPT* and *SAVE* the key](Key-Import) - it will be stored in your phone's key store.
 
 ## Step 4. Decrypt the secret message
 Now it is time to decrypt a secret message. 
@@ -30,7 +30,7 @@ Here it is:
 
 - The app will ask for your fingerprint and decrypt the message. 
 - You can reveal the message with the switch on top of the screen.
-- In case you want to type the message to your PC, please refer to the [autotype](autotype) section.
+- In case you want to type the message to your PC, please refer to the [autotype](Auto-Type) section.
 
 ## Step 5. Mobile Phone Integration.
 
@@ -49,7 +49,7 @@ Congratulations, you have successfully decrypted your first message! 🎉
 ## Setp 6. Generate and Encrypt a New Password
 Now it's time to generate a new password.
 
-Go back to the [QR scanner](qr_scanner) screen and choose [Password Generator](password_generator) from the menu. 
+Go back to the [QR scanner](QR-Code-Scanner) screen and choose [Password Generator](Password-Generator) from the menu. 
 
 ![password generator](./images/password_generator.png)
 
@@ -61,5 +61,5 @@ Whether encrypted or not, you can copy it to the clipboard, send it to another A
 
 ⚠️ Feel free to play around with the test key, just remember not to use it for your real passwords. 
 
-If you now want to delete the test key or create your own, please follow from the [QR scanner](qr_scanner) screen to [Private Keys](key_management).
+If you now want to delete the test key or create your own, please follow from the [QR scanner](QR-Code-Scanner) screen to [Private Keys](Key-Management).
 
