@@ -1,4 +1,3 @@
-# Time-Based OTP Import
 OTP stands for [one-time-password](https://en.wikipedia.org/wiki/Time-based_one-time_password), it is often used in a [multi-factor authentication](https://en.wikipedia.org/wiki/Multi-factor_authentication). 
 
 OTP comes in two flavors: time-based and counter-based, *OneMoreSecret* supports only time-based OTPs.

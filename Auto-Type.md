@@ -1,4 +1,3 @@
-# Auto-Type
 ![auto-type controls](./images/auto-type.png)
 
 With the auto-type feature, OneMoreSecret turns your smartphone into a keyboard. Depending on the context, you can type your password into a desktop application, share a public key as text etc. 

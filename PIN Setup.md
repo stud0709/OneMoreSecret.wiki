@@ -1,4 +1,3 @@
-# PIN Setup
 ![PIN Setup Form](./images/pin_setup.png)
 
 You can protect the app with a PIN. This does not really make sense at a first glance, since the key material is stored in the phone hardware and protected by the finger print. 

@@ -1,5 +1,3 @@
-# File Encryption
-
 ## What it is for
 At times, you will want to store some sensitive information in the cloud. If you don't want Google to snoop around in your files, it is a good idea to encrypt them. It will also protect your data if it is accidentally exposed to a third party. 
 

@@ -1,5 +1,3 @@
-# Password Generator
-
 In case you manage your password primarily on your PC, consider using the password generator of [omsCompanion](https://github.com/stud0709/oms_companion).
 
 ![password generator](./images/password_generator.png)

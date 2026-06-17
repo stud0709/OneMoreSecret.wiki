@@ -1,5 +1,3 @@
-# Key Management
-
 ![Private Keys](./images/private_keys.png)
 
 This view allows you do delete private keys or share **public keys** by copying them to clipboard, sending to another app or [auto-typing](Auto-Type).

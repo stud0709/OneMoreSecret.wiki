@@ -1,4 +1,3 @@
-# Key Import
 ![Key Import](./images/key_import.png)
 
 To import a Private Key, enter its transport password, click *DECRYPT* and then *SAVE*. 

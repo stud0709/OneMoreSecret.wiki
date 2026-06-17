@@ -1,5 +1,3 @@
-# Encrypt Text
-
 Here you can encrypt an arbitrary text. 
 
 ![encrypt text](./images/encrypt_text.png)

@@ -1,5 +1,3 @@
-# OneMoreSecret: Privacy Policy
-
 ## Personal Data
 OneMoreSecret (the "App") does not collect any personal data. No information whatsoever entered into the app is shared with the App developer or a third party.
 

@@ -1,5 +1,3 @@
-# The Hello World Tutorial
-
 ⚠️ **WARNING**: The images in this tutorial may potentially trigger seizures for people with photosensitive epilepsy. Viewer discretion is advised.
 
 In this tutorial you will get familiar with the core functionality of the oneMoreSecret app. 
