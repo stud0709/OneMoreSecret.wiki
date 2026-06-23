@@ -67,4 +67,4 @@ If you store your passwords on your desktop computer, [oms4web](https://github.c
 If we need more than one code, there will be a fast changing sequence of codes in this window, so that it takes maybe a seconds or two to transfer all the data.
 
 ### Decrypting the Data
-The App will then request the key from Android Keystore system. Android will ask you to scan your fingerprint, verify it and decrypt the message on behalf of the app ([here](https://developer.android.com/training/articles/keystore) are some technical details). Now you can either make your password visible on the phone or you just tell the app to [auto-type](./autotype.md) the password back to your PC. 
+The App will then request the key from Android Keystore system. Android will ask you to scan your fingerprint, verify it and decrypt the message on behalf of the app ([here](https://developer.android.com/training/articles/keystore) are some technical details). Now you can either make your password visible on the phone or you just tell the app to [auto-type](Auto-Type) the password back to your PC. 
