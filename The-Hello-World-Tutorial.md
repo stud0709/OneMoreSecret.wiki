@@ -28,7 +28,7 @@ Here it is:
 
 - The app will ask for your fingerprint and decrypt the message. 
 - You can reveal the message with the switch on top of the screen.
-- In case you want to type the message to your PC, please refer to the [auto-type](Auto-Type) section.
+- In case you want to type the message to your PC, please refer to the [Auto-Type](Auto-Type) section.
 
 ## Step 5. Mobile Phone Integration.
 
