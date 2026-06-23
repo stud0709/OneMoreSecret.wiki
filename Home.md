@@ -60,7 +60,7 @@ You have all the toolbox to encrypt and decrypt [passwords](./Password%20Generat
 The app will also respond to specific links in the web browser (as described [here](#login-without-a-password)). Alternatively, you can select the `oms00_....` piece of text on your phone and share it with *OneMoreSecret* (OneMoreSecret will register as a recipient of text data).
 
 ### On Your Desktop Computer
-If you store your passwords on your desktop computer, [omsCompanion](https://github.com/stud0709/oms_companion) will convert your encrypted data into a QR code sequence as soon as you copy it to your clipboard. So on your desktop, a window will pop up:
+If you store your passwords on your desktop computer, [oms4web](https://github.com/stud0709/oms4web) or [omsCompanion](https://github.com/stud0709/oms_companion) will convert your encrypted data into a QR code sequence as soon as you copy it to your clipboard. So on your desktop, a window will pop up:
 
 ![QR sequence](./images/scan.png)
 
@@ -68,14 +68,3 @@ If we need more than one code, there will be a fast changing sequence of codes i
 
 ### Decrypting the Data
 The App will then request the key from Android Keystore system. Android will ask you to scan your fingerprint, verify it and decrypt the message on behalf of the app ([here](https://developer.android.com/training/articles/keystore) are some technical details). Now you can either make your password visible on the phone or you just tell the app to *TYPE* the password back to your PC. 
-
-## Setting Things Up
-You will need a smartphone with Android 12 (API 31) or higher, a fingerprint sensor and a HID Bluetooth Profile (there is an [app](https://play.google.com/store/apps/details?id=com.rdapps.bluetoothhidtester&hl=en&gl=US) to test that). 
-
-⚠️ As the whole thing relies on Android OS and hardware security mechanisms, and every manufacturer has his own hard- and software behind the key store implementation, it's a good idea to choose a smartphone from a renowned manufacturer. We have also seen compatibility issues with older phones which received an Android OS upgrade, but seem to have the older key store under the hood. 
-
-On your Android smartphone, you will need to set up the fingerprint authentification from your system settings. 
-
-If your password database is on your decktop PC, you will also need [oms4web](https://github.com/stud0709/oms4web) or [omsCompanion](https://github.com/stud0709/oms_companion). These apps will generate QR codes from your encrypted data, making it readable for your phone. You can also use them to encrypt your secrets with the public key. 
-
-Once the password has been decrypted, you can auto-type it back to your PC. For this to work, OneMoreSecret acts as a bluetooth keyboard. See [auto-type](./autotype.md) help page in the app for more details.
