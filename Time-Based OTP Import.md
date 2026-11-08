@@ -8,8 +8,10 @@ Once you set up OTP with an online service (say, [Microsoft](https://support.mic
 
 ![totp_import](./images/totp_import.png)
 
-Following our philosophy (separation of concerns), *OneMoreSecret* will NOT store your OTP settings though. It will encrypt them with your private key (to do this, select the private key of your choice from the list) turning them into `oms00_...` notation, that you can copy, send to another app or [auto-type](Auto-Type). 
+Following our philosophy (separation of concerns), *OneMoreSecret* will NOT store your OTP settings though. Select a key from the list to encrypt the OTP settings with its public key. The result is OMS v1 Base64 text, which you can copy, share with another app or [auto-type](Auto-Type). The matching private key is required to decrypt it.
 
 You access your OTP configuration in the [same way](README#how-it-works) as your passwords.
 
 
+
+New encrypted output uses bare Base64 with a decoded `%OMS-` v1 marker. Existing `oms00_` ciphertext remains readable and should be kept as-is. See [OMS v1 transition](Protocol-Transition).

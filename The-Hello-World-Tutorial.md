@@ -1,5 +1,7 @@
 ⚠️ **WARNING**: The images in this tutorial may potentially trigger seizures for people with photosensitive epilepsy. Viewer discretion is advised.
 
+The QR images and sample HTML in this tutorial are **legacy v0 compatibility examples** and remain readable. For the new format, see the [v1 Hello World example](Protocol-v1-Example). Never use a published tutorial key for real secrets.
+
 In this tutorial you will get familiar with the core functionality of the oneMoreSecret app. 
 
 ## Step 1. Setup biometrics

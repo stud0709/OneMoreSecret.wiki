@@ -14,3 +14,5 @@ The session is locked after 5 minutes of inactivity - sounds familiar? This is a
 - [Settings ➔ PIN Setup and Phone Lock](PIN-Setup)
 - [Settings ➔ Private Key Management](Key-Management)
 
+
+New encrypted output uses bare Base64 with a decoded `%OMS-` v1 marker. Existing `oms00_` ciphertext remains readable and should be kept as-is. See [OMS v1 transition](Protocol-Transition).

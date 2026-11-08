@@ -11,3 +11,5 @@ Before you ask: **NO, *OneMoreSecret* is not a crypto wallet**, it does not stor
 If you want more Crypto Currency related features, please [vote](https://github.com/stud0709/OneMoreSecret/issues/21).
 
 ![Crypto Address Generator](./images/crypto_address_generator.png)
+
+Existing cold-wallet backups can also be upgraded: decrypt the old Bitcoin key, choose **Update format**, then **Create backup**. The new HTML document keeps the same wallet address and key, with the latest encrypted format.

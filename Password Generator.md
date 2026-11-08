@@ -21,3 +21,5 @@ Every time you change the settings or click 🪄, a new password is generated. N
 Selecting one of the available private key entries will encrypt the password. Again, you can copy the encrypted password, send it to another app or [auto-type](Auto-Type) it. 
 
 OneMoreSecret does not store your passwords, this password generator is only a helper.
+
+New encrypted output uses bare Base64 with a decoded `%OMS-` v1 marker. Existing `oms00_` ciphertext remains readable and should be kept as-is. See [OMS v1 transition](Protocol-Transition).

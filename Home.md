@@ -1,4 +1,9 @@
 # ![App Icon](https://github.com/stud0709/OneMoreSecret/blob/master/app/src/main/res/mipmap-xhdpi/ic_launcher.png?raw=true) OneMoreSecret
+
+See [OMS v1 transition](Protocol-Transition) for the coordinated upgrade, legacy compatibility and new output formats.
+
+Read the [privacy policy](Privacy-Policy) for local processing, optional network connections and differences between the Google Play and FOSS editions.
+
 OneMoreSecret is a decentralized secrets manager that leverages your smartphone's hardware keystore and biometric authentication to protect your passwords. Instead of relying on a cloud database, your sensitive data (e.g. [passwords](https://github.com/stud0709/OneMoreSecret/wiki/Password-Generator), [TOTP tokens](https://github.com/stud0709/OneMoreSecret/wiki/Time-Based-OTP-Import), [files](https://github.com/stud0709/OneMoreSecret/wiki/File-Encryption), and [Bitcoin private keys](https://github.com/stud0709/OneMoreSecret/wiki/Crypto-Address-Generator)) are encrypted into QR codes or text payloads that can be safely embedded anywhere — even on a public wiki or plain text file.
 
 ## What's wrong with password managers?
@@ -57,7 +62,7 @@ This is a brief overview of the functionality. For every screen, you can find a 
 ### On Your Smartphone
 You have all the toolbox to encrypt and decrypt [passwords](./Password%20Generator.md), [time-based OTPs](./Time-Based%20OTP%20Import.md) or [files](./File%20Encryption.md) on your mobile phone, create and import private keys etc.
 
-The app will also respond to specific links in the web browser (as described [here](#login-without-a-password)). Alternatively, you can select the `oms00_....` piece of text on your phone and share it with *OneMoreSecret* (OneMoreSecret will register as a recipient of text data) or pass it via the clipboard.
+The app will also respond to specific links in the web browser (as described [here](#login-without-a-password)). Alternatively, you can select the complete OMS Base64 text (or an existing `oms00_....` message) on your phone and share it with *OneMoreSecret* (OneMoreSecret will register as a recipient of text data) or pass it via the clipboard.
 
 ### On Your Desktop Computer
 If you store your passwords on your desktop computer, [oms4web](https://github.com/stud0709/oms4web) or [omsCompanion](https://github.com/stud0709/oms_companion) will convert your encrypted data into a QR code sequence as soon as you copy it to your clipboard. So on your desktop, a window will pop up:
@@ -67,4 +72,4 @@ If you store your passwords on your desktop computer, [oms4web](https://github.c
 If we need more than one code, there will be a fast changing sequence of codes in this window, so that it takes maybe a seconds or two to transfer all the data.
 
 ### Decrypting the Data
-The App will then request the key from Android Keystore system. Android will ask you to scan your fingerprint, verify it and decrypt the message on behalf of the app ([here](https://developer.android.com/training/articles/keystore) are some technical details). Now you can either make your password visible on the phone or you just tell the app to [auto-type](Auto-Type) the password back to your PC. 
+The App will then request the key from Android Keystore system. Android will ask you to scan your fingerprint, verify it and decrypt the message on behalf of the app ([here](https://developer.android.com/training/articles/keystore) are some technical details). Now you can either make your password visible on the phone or you just tell the app to [auto-type](Auto-Type) the password back to your PC.
